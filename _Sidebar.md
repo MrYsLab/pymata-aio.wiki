@@ -1,14 +1,11 @@
 * [What is pymata_aio?](https://github.com/MrYsLab/pymata-aio/wiki)
-     * [Major Features](https://github.com/MrYsLab/pymata-aio/wiki/Major-Features)
-     * pymata_aio's 3 APIs
-          * pymata_core
-          * pymata3
-          * pymata_iot
-* System Requirments
+* [Major Features](https://github.com/MrYsLab/pymata-aio/wiki/Major-Features)
+* System Requirements
 * Installation
-* [API Docmentation](https://mryslab.github.io/pymata-aio/documentation/html/index.html)
-     * pymata_core
+* [API Documentation](https://mryslab.github.io/pymata-aio/documentation/html/index.html)
+     * [pymata_core](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_core.PymataCore-class.html)
      * pymata_3
      * pymata_iot
-* FirmataPlus
+* Using the APIs
+* Installing FirmataPlus
 * How We Test
