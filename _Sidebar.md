@@ -6,7 +6,7 @@
           * pymata_iot
 * System Requirments
 * Installation
-* [API Docmentation](http://htmlpreview.github.com/?https://github.com/MrYsLab/pymata-aio/master/documentation/html/index.htnl)
+* [API Docmentation](https://mryslab.github.io/pymata-aio/documentation/html/index.html)
      * pymata_core
      * pymata_3
      * pymata_iot
