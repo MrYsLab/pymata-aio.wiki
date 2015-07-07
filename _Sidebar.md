@@ -1,5 +1,5 @@
 * What is pymata_aio?
-     * Major Features
+     * [Major Features](https://github.com/MrYsLab/pymata-aio/wiki/Major-Features)
      * pymata_aio's 3 APIs
           * pymata_core
           * pymata3
