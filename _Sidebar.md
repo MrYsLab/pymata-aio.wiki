@@ -7,5 +7,8 @@
      * [pymata_3](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata3.PyMata3-class.html)
      * [pymata_iot](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_iot.PymataIOT-class.html)
 * Using the APIs
+     * pymata_core
+     * pymata3
+     * pymata_iot
 * Installing FirmataPlus
 * How We Test
