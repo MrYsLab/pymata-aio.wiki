@@ -6,7 +6,7 @@
      * [pymata_core](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_core.PymataCore-class.html)
      * [pymata_3](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata3.PyMata3-class.html)
      * [pymata_iot](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_iot.PymataIOT-class.html)
-* Using the APIs
+* API Usage Notes
      * pymata_core
      * pymata3
      * pymata_iot
