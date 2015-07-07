@@ -1,3 +1,4 @@
+* **Implemented using the high efficiency Python [asyncio](https://docs.python.org/3/library/asyncio.html) library.**
 * **Choose From 3 Included APIs**
      * **pymata_core** - a pure asyncio method call API.
      * **pymata3** - a pymata_aio plugin method call API that acts as a proxy for pymata_core. It shields the user from the details of the asyncio library.
