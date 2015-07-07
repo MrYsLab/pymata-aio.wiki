@@ -4,7 +4,7 @@
 * Installation
 * [API Documentation](https://mryslab.github.io/pymata-aio/documentation/html/index.html)
      * [pymata_core](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_core.PymataCore-class.html)
-     * [pymata_3](https://mryslab.github.io/pymata-aio/documentation/html/index.html)
+     * [pymata_3](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_3.PyMata3.html)
      * pymata_iot
 * Using the APIs
 * Installing FirmataPlus
