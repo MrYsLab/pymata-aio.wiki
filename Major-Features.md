@@ -1,12 +1,12 @@
 * **Implemented using the high efficiency Python [asyncio](https://docs.python.org/3/library/asyncio.html) library.**
 * **Choose From 3 Included APIs**
      * **pymata_core** - a pure asyncio method call API.
-     * **pymata3** - a pymata_aio plugin method call API that acts as a proxy for pymata_core. It shields the user from the details of the asyncio library.
-     * **pymata_iot** - a pymata_aio plugin API that implements an [Autobahn](http://autobahn.ws/python/) Websocket server, and uses JSON messaging to communicate with your applcation. Control your Arduino from a webpage!
+     * **pymata3** - a pymata_aio plugin implementing a method call API that acts as a proxy for pymata_core. It shields the user from the details of the asyncio library.
+     * **pymata_iot** - a pymata_aio plugin API that implements an [Autobahn](http://autobahn.ws/python/) Websocket server, and uses JSON messaging for application communication. **Control your Arduino from a webpage!**
 * **Implements 100% of the StandardFirmata Protocol (StandardFirmata 2.43).**
-* **Auto-detects the Arduino COM ports.**
-* **Integrated Control-C Handler**
-* **FirmataPlus (enhanced StandaradFirmata sketch) included to support:**
+* **Auto-detects Arduino COM ports.**
+* **Provides an Integrated Control-C Handler**
+* **FirmataPlus (enhanced StandaradFirmata sketch) included with distribution. It adds support for:**
      * **HC-SRO4 Ultrasonic Distance Sensors using a single pin.**
      * **Stepper Motors.**
      * **Piezo Tone Generation.**
