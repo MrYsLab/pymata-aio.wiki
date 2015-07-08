@@ -13,5 +13,4 @@
      * pymata3
      * pymata_iot
           * [Uno Control Demo](http://mryslab.github.io/pymata-aio/examples/uno_iot_tester.html)
-* Installing FirmataPlus
-* How We Test
+* How We Tested
