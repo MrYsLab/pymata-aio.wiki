@@ -1,4 +1,4 @@
-* [What is pymata_aio?](https://github.com/MrYsLab/pymata-aio/wiki)
+* [Home](https://github.com/MrYsLab/pymata-aio/wiki)
 * [Major Features](https://github.com/MrYsLab/pymata-aio/wiki/Major-Features)
 * [Pre-Installation Requirements](https://github.com/MrYsLab/pymata-aio/wiki/Pre-Installation-Requirements)
 * Installation "How-To"
