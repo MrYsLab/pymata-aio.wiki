@@ -1,4 +1,13 @@
-**_FirmataPlus_** is a custom enhanced version of StandardFirmata that is included with this distribution. It is distributed as a zip file. If you downloaded the pyamat_aio distribution from Github and extracted the files, you will find a libraries.zip file in the FirmataPlus directory. You can also directly download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
+**_FirmataPlus_** is a custom enhanced version of StandardFirmata that is included with this distribution.
+It provides support for:
+
+1. HC-SR04 Sonar distance devices
+1. Rotary Encoder
+1. Stepper Motor Support
+1. Piezo tone generation.
+
+
+It is distributed as a zip file. If you downloaded the pyamat_aio distribution from Github and extracted the files, you will find a libraries.zip file in the FirmataPlus directory. You can also directly download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
 
 Open the Arduino IDE and select File/Preferences to determine your _sketchbook_ location. 
 
