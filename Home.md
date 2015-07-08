@@ -3,8 +3,8 @@
 
 # UNDER CONSTRUCTION
 
-# What Is _pymata_aio_?
-Pymata-aio is a Python based [Arduino StandardFirmata](http://firmata.org/wiki/Main_Page)  client, implemented using Python [asyncio](https://docs.python.org/3/library/asyncio.html).
+# So, what Is _pymata_aio_?
+It is a Python [Arduino StandardFirmata](http://firmata.org/wiki/Main_Page)  client, implemented using the Python [asyncio](https://docs.python.org/3/library/asyncio.html) library. The asyncio library offers an efficient non-blocking I/O concurrency programming mode.
 
 Three independent APIs are offered as part of the release for maximum application development flexibility.. 
 
