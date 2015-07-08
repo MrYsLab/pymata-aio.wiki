@@ -2,6 +2,8 @@
 * [Major Features](https://github.com/MrYsLab/pymata-aio/wiki/Major-Features)
 * [Pre-Installation Requirements](https://github.com/MrYsLab/pymata-aio/wiki/Pre-Installation-Requirements)
 * [Installation](https://github.com/MrYsLab/pymata-aio/wiki/Installation)
+* [Uploading StandardFirmata]
+* [Uploading FirmataPlus]
 * [API Documentation](https://mryslab.github.io/pymata-aio/documentation/html/index.html)
      * [pymata_core](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_core.PymataCore-class.html)
      * [pymata_3](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata3.PyMata3-class.html)
