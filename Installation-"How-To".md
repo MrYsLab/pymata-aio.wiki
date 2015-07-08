@@ -1,0 +1,15 @@
+The pip installation utility is included with Python 3.4.3. 
+
+To install:
+
+Open a command window and type:
+
+`pip install pymata_aio`
+
+or
+
+`sudo pip install pymata_aio`
+
+
+This will install the pymata_aio API files and its required external libraries.
+
