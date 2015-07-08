@@ -1,5 +1,5 @@
-* **Python Version 3.4.3 or higher**: 
-* **External Python libraries loaded on your computer** (if using pip to install, the required libraries will automatically be loaded.
+* **[Python version 3.4.3](https://www.python.org/downloads/) or higher installed on your computer**. 
+* **External Python libraries loaded on your computer** (if you will be using pip to install pymata_aio, the required libraries will automatically be loaded and you can skip this step.
      * [pySerial](http://pyserial.sourceforge.net/)
      * [Autobahn/Python with asyncio option](http://autobahn.ws/python/installation.html)
-* **StandardFirmata uploaded to your Arduino using the [Arduino IDE 1.6.5 or greater] (https://www.arduino.cc/en/Main/Software)** 
+* The [Arduino IDE v1.6.5 or greater] (https://www.arduino.cc/en/Main/Software) installed on your computer** 
