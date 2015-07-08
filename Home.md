@@ -12,4 +12,4 @@ The first API, _pymata_core_, is a pure asyncio method call interface for those 
 
 The second API, _pymata3_, implements a proxy method call interface shielding the user from asyncio. It is the first of two pymata_aio _"plugin"_ APIs that use pymata_core as its engine.
 
-The last API, _pymata_iot_, is implemented as an [Autobahn](http://autobahn.ws/python/) WebSocket server. It uses a JSON message interface. This allows the client to be language independent. Both Python and JavaScript examples are provided [here](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes). 
+The last API, _pymata_iot_, is implemented as an [Autobahn](http://autobahn.ws/python/) WebSocket server. It uses a JSON message interface allowing the client to be totally language independent. Both Python and JavaScript examples are provided [here](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes). 
