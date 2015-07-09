@@ -12,13 +12,13 @@ This release includes three independent APIs, affording the design developer max
 ### pymata_core
 A pure asyncio  method call API intended for those who wish to use asyncio directly. It exposes its underlying asyncio _task/coroutine/futures_ model to the developer.
 
-[Click here for a link to sample code illustrating pymata_core in use.](https://gist.github.com/MrYsLab/df8ec22ea16de6c84d67).
+[Click here to see sample code illustrating pymata_core in use.](https://gist.github.com/MrYsLab/df8ec22ea16de6c84d67).
 
 ### pymata3
 This API is intended for those who wish to have all of the performance advantages of pymata_core, but do not wish to work directly with asyncio tasks, coroutines and futures. It is a proxy API for pymata_core, "hiding" the asyncio details from the application.
 
-[Click here for a link to sample code illustrating pymata3 in use.](https://github.com/MrYsLab/pymata-aio/wiki/Pymata3-Usage-Notes)
+[Click here to see sample code illustrating pymata3 in use.](https://gist.github.com/MrYsLab/8b735813e413bf62b455)
 ### pymata_iot
 Would you like to **_connect_** and control your **_Arduino over the Internet_**? The pymata_iot API allows you to easily accomplish this through a set of JSON messages. It is a ready to run, Autobahn WebSocket server application and Because it uses JSON messaging, it is totally language independent!
 
-[Click here for a link to an HTML/JavaScript web page example that communicates with pymata_iot.](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes).
+[Click here to see a simple HTML/JavaScript web page example that communicates with pymata_iot.](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes).
