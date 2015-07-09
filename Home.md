@@ -12,7 +12,7 @@ This release includes three independent APIs, affording the design developer max
 ### pymata_core
 A pure asyncio  method call API intended for those who wish to use asyncio directly. It exposes its underlying asyncio _task/coroutine/futures_ model to the developer.
 
-[Click here for a link to sample code illustrating pymata_core in use.](https://github.com/MrYsLab/pymata-aio/wiki/PymataCore-Usage-Notes).
+[Click here for a link to sample code illustrating pymata_core in use.](https://gist.github.com/MrYsLab/df8ec22ea16de6c84d67).
 
 ### pymata3
 This API is intended for those who wish to have all of the performance advantages of pymata_core, but do not wish to work directly with asyncio tasks, coroutines and futures. It is a proxy API for pymata_core, "hiding" the asyncio details from the application.
