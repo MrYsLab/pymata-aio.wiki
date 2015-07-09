@@ -13,7 +13,7 @@ Standalone Devices:
 * Tested:
      * i2c read with the [Sparkfun TMP-102](https://www.sparkfun.com/products/11931)
      * i2c write with the [Adafruit 8x8 Bicolor LED Display](https://www.adafruit.com/products/902)
-     * [HC-SR04 Sonar Device](http://www.amazon.com/gp/product/B0089VA3AY?psc=1&redirect=true&ref_=oh_aui_detailpage_o06_s00)
-     * [Stepper Motors](http://www.amazon.com/gp/product/B00JB22IQC?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00)
+     * [HC-SR04 Sonar Device](http://www.amazon.com/gp/product/B0089VA3AY?psc=1&redirect=true&ref_=oh_aui_detailpage_o06_s00) (FirmataPlus Feature)
+     * [Stepper Motors](http://www.amazon.com/gp/product/B00JB22IQC? psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00) (FirmataPlus Feature)
     
      
