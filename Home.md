@@ -4,12 +4,19 @@
 # UNDER CONSTRUCTION
 
 # So, what Is _pymata_aio_?
-It is an [Arduino StandardFirmata](http://firmata.org/wiki/Main_Page)  client, implemented using the Python [asyncio](https://docs.python.org/3/library/asyncio.html) library. Python _asyncio,_ allows concurrency challenges to be met simply and efficiently.
+It's the _second generation_ of the **PyMata** _easy-to-use_ application programming interface for [Arduino Firmata](https://github.com/firmata/arduino). To provide maximum performance, the concurrency model implemented, takes full advantage of the [Python asyncio library](https://docs.python.org/3/library/asyncio.html), with asyncio tasks and coroutines at its core.
 
-Pymata_aio includes three independent APIs designed to allow a developer to meet their needs in the most flexible way possible. All three APIs implement event notification using both a callback strategy as well as a polling strategy. In addition, all three APIs allow the application to optionally set a threshold monitoring point for each pin. When a threshold is met, a time stamped event message is generated.
+To provide the developer with the maximum amount of design flexibility, three independent APIs are included with this release.
+### pymata_core
 
-The first API, _pymata_core_, is a pure asyncio method call interface for those comfortable with programming directly with asyncio. This API is the foundation of pymata_aio.
+A pure asyncio  method call API intended for those who wish to use asyncio directly.
 
-The second API, _pymata3_, implements a proxy method call interface for pymata_core.  "hiding" the asyncio details from the user without losing any functionality.
+### pymata3
+This API is intended for those who wish to have all of the performance advantages of pymata_core, but do not wish to work directly with asyncio tasks, coroutines and futures. It is a proxy API for pymata_core, "hiding" the asyncio internal details.
 
-The last API, _pymata_iot_, is implemented as an [Autobahn](http://autobahn.ws/python/) WebSocket server application. It uses a JSON message interface providing a totally language independent solution that communicates over the internet. To illustrate the language independent nature of pymata_iot, both Python and JavaScript examples will be provided [here](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes). PymataIOT is the second of two pymata-aio _"plugin"_ APIs.
+Click here to see a sample use of pymata3.
+
+### pymata_iot
+Want to connect communicate with your Arduino over the Internet? This API provides a JSON messaging interface to do so. It runs as an Autobahn WebSocket server application, and is therefore language independent.
+
+Click here to see a sample demonstrating both a Python interface and a JavaScript interface.
