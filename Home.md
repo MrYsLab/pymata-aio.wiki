@@ -16,8 +16,7 @@ A pure asyncio  method call API intended for those who wish to use asyncio direc
 ### pymata3
 This API is intended for those who wish to have all of the performance advantages of pymata_core, but do not wish to work directly with asyncio tasks, coroutines and futures. It is a proxy API for pymata_core, "hiding" the asyncio details from the application.
 
-Click here to see a sample use of pymata3.
-
+[Click here to view a sample of code using pymata3.](https://github.com/MrYsLab/pymata-aio/wiki/Pymata3-Usage-Notes)
 ### pymata_iot
 Would you like to **_connect_** and control your **_Arduino over the Internet_**? The pymata_iot API allows you to easily accomplish this through a set of JSON messages. It is a ready to run, Autobahn WebSocket server application and Because it uses JSON messaging, it is totally language independent!
 
