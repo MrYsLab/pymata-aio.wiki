@@ -21,4 +21,4 @@ This API is intended for those who wish to have all of the performance advantage
 ### pymata_iot
 Would you like to **_connect_** and control your **_Arduino over the Internet_**? The pymata_iot API allows you to easily accomplish this through a set of JSON messages. It is a ready to run, Autobahn WebSocket server application and Because it uses JSON messaging, it is totally language independent!
 
-[Click here to see a simple HTML/JavaScript web page example that communicates with pymata_iot.](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes).
+[Click here to see a simple HTML/JavaScript web page example that communicates with pymata_iot.](https://gist.github.com/MrYsLab/fc6d9def21832f4b743b).
