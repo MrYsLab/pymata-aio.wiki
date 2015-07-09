@@ -9,7 +9,7 @@
      * [pymata_3](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata3.PyMata3-class.html)
      * [pymata_iot](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_iot.PymataIOT-class.html)
 * API Usage Notes
-     * pymata_core
+     * [pymata_core](https://github.com/MrYsLab/pymata-aio/wiki/PymataCore-Usage-Notes)
      * pymata3
      * pymata_iot
           * [Uno Control Demo](http://mryslab.github.io/pymata-aio/examples/uno_iot_tester.html)
