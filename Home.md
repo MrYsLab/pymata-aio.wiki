@@ -6,7 +6,7 @@
 # So, what Is _pymata_aio_?
 It's the _second generation_ of the **PyMata** _easy-to-use,_ application programming interface for [Arduino Firmata](https://github.com/firmata/arduino). It uses the [Python asyncio library](https://docs.python.org/3/library/asyncio.html) at its core, for maximum concurrency performance. 
 
-To provide the developer with the greatest amount of design flexibility, three independent APIs are included with this release.
+This release includes three independent APIs, affording the design developer maximal design flexibility.
 ### pymata_core
 
 A pure asyncio  method call API intended for those who wish to use asyncio directly. It exposes its underlying asyncio _task/coroutine/futures_ model to the developer.
