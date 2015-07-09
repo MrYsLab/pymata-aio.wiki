@@ -12,6 +12,6 @@
      * **Stepper Motors.**
      * **Piezo Tone Generation.**
      * **2 Pin Rotary Encoder Support.**
-* **Automatically capture and time-stamp transient analog and digital input events, using a user specified threshold value.**
+* **Ability to automatically capture and time-stamp user specified analog and digital transient input events on a per-pin basis.**
 * **All 3 APIs support callback as well as a polled interface.**
 
