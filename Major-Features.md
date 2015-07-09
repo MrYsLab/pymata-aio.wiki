@@ -12,6 +12,6 @@
      * **Stepper Motors.**
      * **Piezo Tone Generation.**
      * **2 Pin Rotary Encoder Support.**
-* **Automatically capture and time-stamp analog and digital transitory input events.**
+* **Automatically capture and time-stamp analog and digital transient input events.**
 * **All 3 APIs support callback as well as a polled interface.**
 
