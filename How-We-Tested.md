@@ -1,5 +1,7 @@
 Many projects use standalone unit tests for code verification. Because pymata_aio is so heavily hardware dependent, we tested with Arduino boards configured with hardware devices. Code coverage was applied while running the tests to verify that as much code as possible was exercised. The tests used are located in the [_**test**_](https://github.com/MrYsLab/pymata-aio/tree/master/test) directory of the Github distribution.
 
+[PyCharm](https://www.jetbrains.com/pycharm/) was used for all development and testing. Tests were performed using [pytest](http://pytest.org/latest/) when running [test_all.py](https://github.com/MrYsLab/pymata-aio/blob/master/test/test_all.py).
+
 Hardware Used:
 
 [CodeShield Board](http://codeshield.diyode.com/):
