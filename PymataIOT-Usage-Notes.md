@@ -7,7 +7,7 @@ The parameter field describes the message format for a message coming from your 
 
 These messages are totally asynchronous so your application must be ready to receive them at any time. For example, after setting a pin as an input pin (either analog or digital), pymata_aio will start sending data change messages as soon as they start arriving.
 
-[Click here] (https://gist.github.com/MrYsLab/fc6d9def21832f4b743b) to see the code for a simple html/JavaScript example.
+[Click here] (https://gist.github.com/MrYsLab/fc6d9def21832f4b743b) to see the code for a simple html/JavaScript example of setting a pin for PWM mode and then setting its output value to 128.
 
 ## Using PyMataIOT
 PymataIOT is invoked from a command line. Here is the usage information from the command line:
