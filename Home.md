@@ -13,7 +13,7 @@ The pymata3 API is modeled after the original PyMata API and will seem most fami
 [Click here to see sample code illustrating pymata3 in use.](https://gist.github.com/MrYsLab/8b735813e413bf62b455)
 
 ### pymata_core
-A pure asyncio  method call API intended for those who wish to use asyncio directly. It exposes its underlying asyncio _task/coroutine/futures_ model to the developer.
+This API is a  pure asyncio  method call API intended for those who wish to use asyncio directly. It exposes its underlying asyncio _task/coroutine/futures_ model to the developer.
 
 [Click here to see sample code illustrating pymata_core in use.](https://gist.github.com/MrYsLab/df8ec22ea16de6c84d67).
 ### pymata_iot
