@@ -5,11 +5,11 @@ To install:
 
 Open a command window and type:
 
-`pip install pymata_aio`
+`pip install pymata-aio`
 
 or
 
-`sudo pip install pymata_aio`
+`sudo pip install pymata-aio`
 
 
 This will install the pymata_aio API files and their required external libraries.
