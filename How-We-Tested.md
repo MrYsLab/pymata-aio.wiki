@@ -1,4 +1,4 @@
-Many projects use standalone unit tests for code verification. Because pymata_aio is so heavily hardware dependent, we tested with Arduino boards configured with hardware devices. Code coverage was applied while running the tests to verify that as much code as possible was exercised. The tests used are located in the tests directory of the Github distribution.
+Many projects use standalone unit tests for code verification. Because pymata_aio is so heavily hardware dependent, we tested with Arduino boards configured with hardware devices. Code coverage was applied while running the tests to verify that as much code as possible was exercised. The tests used are located in the _test_ directory of the Github distribution.
 
 Hardware Used:
 
