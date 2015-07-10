@@ -9,7 +9,6 @@
      * [pymata_core](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_core.PymataCore-class.html)
      * [pymata_iot](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_iot.PymataIOT-class.html)
 * API Usage Notes
-    
      * [pymata3](https://github.com/MrYsLab/pymata-aio/wiki/Pymata3-Usage-Notes)
      * [pymata_core](https://github.com/MrYsLab/pymata-aio/wiki/PymataCore-Usage-Notes)
      * [pymata_iot](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes)
