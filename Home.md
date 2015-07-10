@@ -3,18 +3,17 @@
 # So, what Is _pymata_aio_?
 It's the _second generation_ of the **PyMata** _easy-to-use,_ application programming interface for [Arduino Firmata](https://github.com/firmata/arduino). It uses the [Python asyncio library](https://docs.python.org/3/library/asyncio.html) at its core, for maximum concurrency performance. 
 
-This release includes three independent APIs, affording the design developer maximal design flexibility.
-## Three APIs Included:
+## Choose From Three Included Independent APIs:
+
+### pymata3
+The pymata3 API is modeled after the original PyMata API and will seem most familiar to current PyMata users. This API acts as a proxy for the pymata_core API. It provides all of the advantages of running pymata_core, but without the complexities of using asyncio directly.
+
+[Click here to see sample code illustrating pymata3 in use.](https://gist.github.com/MrYsLab/8b735813e413bf62b455)
 
 ### pymata_core
 A pure asyncio  method call API intended for those who wish to use asyncio directly. It exposes its underlying asyncio _task/coroutine/futures_ model to the developer.
 
 [Click here to see sample code illustrating pymata_core in use.](https://gist.github.com/MrYsLab/df8ec22ea16de6c84d67).
-
-### pymata3
-This API is intended for those who wish to have all of the performance advantages of pymata_core, but do not wish to work directly with asyncio tasks, coroutines and futures. It is a proxy API for pymata_core, "hiding" the asyncio details from the application.
-
-[Click here to see sample code illustrating pymata3 in use.](https://gist.github.com/MrYsLab/8b735813e413bf62b455)
 ### pymata_iot
 Would you like to **_connect_** and control your **_Arduino over the Internet_**? The pymata_iot API allows you to easily accomplish this through a set of JSON messages. It is a ready to run, Autobahn WebSocket server application and Because it uses JSON messaging, it is totally language independent!
 
