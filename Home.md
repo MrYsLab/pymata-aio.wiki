@@ -19,4 +19,6 @@ This API is a  pure asyncio  method call API intended for those who wish to use 
 ### pymata_iot
 Would you like to **_connect_** and control your **_Arduino over the Internet_**? PyMata_IOT is a ready to run, Autobahn WebSocket server application, included with this package. Its API is a set of JSON messages exchanged between your application and the server. Because it uses JSON messages, it is totally language independent. You can write your WebSocket client using Python, JavaScript or any other language of your choosing. 
 
-[Click here to see a simple HTML/JavaScript web page example that communicates with pymata_iot](https://gist.github.com/MrYsLab/fc6d9def21832f4b743b). It provides the exact the same functionality as the other two examples above, but it provides a web page with two buttons to turn the LED on and off.
+[Click here to see a simple HTML/JavaScript web page example that communicates with pymata_iot](https://gist.github.com/MrYsLab/fc6d9def21832f4b743b). 
+
+It provides the exact the same functionality as the other two examples above, but it provides a web page with two buttons to turn the LED on and off.
