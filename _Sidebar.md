@@ -12,6 +12,5 @@
      * [pymata3](https://github.com/MrYsLab/pymata-aio/wiki/Pymata3-Usage-Notes)
      * [pymata_core](https://github.com/MrYsLab/pymata-aio/wiki/PymataCore-Usage-Notes)
      * [pymata_iot](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes)
-          
 * [How We Tested](https://github.com/MrYsLab/pymata-aio/wiki/How-We-Tested)
 * [Reporting Bugs/Contact Info](https://github.com/MrYsLab/pymata-aio/wiki/Contacting-Us)
