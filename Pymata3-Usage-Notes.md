@@ -7,5 +7,11 @@ Examples:
 * [Setting digital pin 6 to PWM mode and setting its value to 128](https://github.com/MrYsLab/pymata-aio/blob/master/examples/3_sample.py)
 
 * [Controlling a Servo](https://github.com/MrYsLab/pymata-aio/blob/master/test/servo.py) 
-[Click here](https://gist.github.com/MrYsLab/8b735813e413bf62b455) to see an example of setting a pin for PWM mode and then setting its output value to 128.
 
+* [A port of the Sparkun MMA8452Q Accelerometer i2c library.] (https://github.com/MrYsLab/pymata-aio/blob/master/examples/mma8452q.py) Requires the use of FirmataPlus.
+
+* [Controlling a Stepper Motor](https://github.com/MrYsLab/pymata-aio/blob/master/test/stepper.py) Requires the use of FirmataPlus.
+
+* [Controlling SR-04 Sonar Distance Device](https://github.com/MrYsLab/pymata-aio/blob/master/test/ping.py) Requires the use of FirmataPlus.
+
+* [Creating a tone with a Piezo device](https://github.com/MrYsLab/pymata-aio/blob/master/test/tone_test.py) Requires the use of FirmataPlus.
