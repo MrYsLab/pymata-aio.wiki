@@ -1,6 +1,6 @@
 JSON messaging is used to communicate between PyMataIOT and your application.
 
-**To see the format for the JSON messages, click on this [link](https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_aio.pymata_iot.PymataIOT-class.html), then**
+**To see the format for the JSON messages, click on this [link](https://github.com/MrYsLab/pymata-aio/blob/gh-pages/documentation/html/pymata_aio.pymata_iot.PymataIOT-class.html), then**
 **scroll down to the _Method Detail_ section.** 
 
 The parameter field describes the message format for a message coming from your application to pymata_iot. The return field describes the format of messages sent from pymata_aio to your application. 
