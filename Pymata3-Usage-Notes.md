@@ -10,7 +10,7 @@ Examples:
 
 * Control an Adafruit 8x8 bicolor LED display using i2c
     * [A port of the Adafruit-LED-Backpack-Library](https://github.com/MrYsLab/pymata-aio/blob/master/test/i2c/i2c_write/bicolor_display_controller.py)
-    * An [application] that uses this library to display a frown face, neutral face, and smiley face on the dispay.(https://github.com/MrYsLab/pymata-aio/blob/master/test/i2c/i2c_write/i2c_write.py) 
+    * An [application](https://github.com/MrYsLab/pymata-aio/blob/master/test/i2c/i2c_write/i2c_write.py) that uses this library to display a frown face, neutral face, and smiley face on the dispay. 
 
 * [A port of the Sparkun MMA8452Q Accelerometer i2c library.] (https://github.com/MrYsLab/pymata-aio/blob/master/examples/mma8452q.py) Requires the use of FirmataPlus.
 
