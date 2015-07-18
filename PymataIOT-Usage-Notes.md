@@ -1,3 +1,7 @@
+Some Examples:
+* [A Simple HTML Example](https://gist.github.com/MrYsLab/fc6d9def21832f4b743b)
+* [A Full Uno Web Controller](http://mryslab.github.io/pymata-aio/examples/uno_iot_tester.html)
+
 JSON messaging is used to communicate between PyMataIOT and your application.
 
 **To see the format for the JSON messages, click on this [link](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_iot.PymataIOT-class.html), then**
