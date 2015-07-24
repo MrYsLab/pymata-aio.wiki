@@ -17,22 +17,19 @@ These messages are totally asynchronous so your application must be ready to rec
 ## Using PyMataIOT
 PymataIOT is invoked from a command line. Here is the usage information from the command line:
 
+```
+usage: pymata_iot.py [-h] [-host HOSTNAME] [-port PORT] [-wait WAIT]
+                     [-comport COM] [-sleep SLEEP] [-log LOG]
 
-> **usage: pymata_iot.py [-h] [-host HOSTNAME] [-port PORT] [-wait WAIT] [-comport COM] [-sleep SLEEP]**
-
-> **optional arguments:**
-
->     -h, --help      show this help message and exit
-
->     -host HOSTNAME  Server name or IP address
-
->     -port PORT      Server port number
-
->     -wait WAIT      Arduino wait time
-
->     -comport COM    Arduino COM port
-
->     -sleep SLEEP    sleep tune in ms.
+optional arguments:
+  -h, --help      show this help message and exit
+  -host HOSTNAME  Server name or IP address
+  -port PORT      Server port number
+  -wait WAIT      Arduino wait time
+  -comport COM    Arduino COM port
+  -sleep SLEEP    sleep tune in ms.
+  -log LOG        redirect console output to log file
+```
 
 The default host is "localhost"
 
@@ -43,6 +40,8 @@ The default wait is 2 seconds. If you are using a Leonardo, you can set this to 
 If you wish to override the auto com port detection, then set the comport option.
 
 The -sleep option default is 001 seconds. You probably should not change this value.
+
+The -log option default is False, sending all output to the console.
 
 When pymata_iot successfully starts, you should something like the following on your console:
 
