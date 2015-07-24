@@ -45,14 +45,15 @@ The -log option default is False, sending all output to the console.
 
 When pymata_iot successfully starts, you should something like the following on your console:
 
-> PyMata_aio version 1.0		Copyright (c) 2015 Alan Yorinks All rights reserved.
+```
+pymata_aio Version 1.3	Copyright (c) 2015 Alan Yorinks All rights reserved.
 
-> Using COM Port:/dev/ttyACM0
+Using COM Port:/dev/ttyUSB0
 
-> Initializing Arduino - Please wait... Auto-discovery complete. Found 20 Digital Pins and 6 Analog Pins
+Initializing Arduino - Please wait... Auto-discovery complete. Found 20 Digital Pins and 6 Analog Pins
 
 
-> Websocket server operating on: ws://localhost:9000
-
+Websocket server operating on: ws://localhost:9000
+```
 
 
