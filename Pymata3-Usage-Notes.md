@@ -1,4 +1,4 @@
-When using the pymata3 API and wish to include a sleep in your application, use the pymata3 sleep method instead of time.sleep().
+**When using the pymata3 API and wish to include a sleep in your application, use the pymata3 sleep method instead of time.sleep(). So if your pymata3 instance is called 'board', and you want to sleep for 1 second, you would call board.sleep(1)**
 
 If your code calls a blocking method or function, you may need to convert that code to an asyncio future.
 Look at the [source code for the read method](https://mryslab.github.io/pymata-aio/documentation/html/pymata_aio.pymata_serial.PymataSerial-class.html) of pymata_serial to see how to create a non-blocking future from a blocking call.
