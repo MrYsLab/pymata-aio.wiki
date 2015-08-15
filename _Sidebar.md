@@ -4,8 +4,8 @@
 * [Installation](https://github.com/MrYsLab/pymata-aio/wiki/Installation)
 * [Uploading StandardFirmata](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-StandardFirmata-To-Arduino)
 * [Uploading FirmataPlus](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
-* [API Documentation](http://htmlpreview.github.com/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/index.html)
-     * [pymata_3](http://htmlpreview.github.com/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_aio.pymata3.PyMata3-class.html)
+* [API Documentation](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/index.html)
+     * [pymata_3](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_aio.pymata_aio.pymata3.PyMata3-class.html)
      * [pymata_core](http://htmlpreview.github.com/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_aio.pymata_core.PymataCore-class.html)
      * [pymata_iot](http://htmlpreview.github.com/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_aio.pymata_iot.PymataIOT-class.html)
 * API Usage Notes / Examples
