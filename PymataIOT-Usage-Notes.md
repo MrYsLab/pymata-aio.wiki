@@ -37,6 +37,16 @@ The default port is 9000
 
 The default wait is 2 seconds. If you are using a Leonardo, you can set this to zero for quicker boot times.
 
+Here are some typical reset wait times by board type:
+
+| Board Type    | Seconds       |
+|:-------------:|--------------:|
+| Uno           | 2 (default)   |
+| Leonardo      | 0             |
+| Teensy        | 5             |
+
+For other board types, you may need to experiment with this value.
+
 If you wish to override the auto com port detection, then set the comport option.
 
 The -sleep option default is 001 seconds. You probably should not change this value.
