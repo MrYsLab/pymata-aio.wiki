@@ -1,4 +1,4 @@
-When instantiating pymata_core, the `arduino_wait` parameter is set to a default value of 2 seconds. This value specifies the amount of time needed to allow the Arduino to complete a reset cycle. Make sure that this value is set to matche the reset needs of your Arduino board type.
+When instantiating pymata_core, the `arduino_wait` parameter is set to a default value of 2 seconds. This value specifies the amount of time needed to allow the Arduino to complete a reset cycle. Make sure that this value is set to match the reset needs of your Arduino board type.
 
 Here are some typical reset wait times by board type:
 
