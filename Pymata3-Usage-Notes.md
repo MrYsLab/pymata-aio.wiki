@@ -1,3 +1,15 @@
+When instantiating pymata3, the `arduino_wait` parameter is set to a default value of 2 seconds. This value specifies the amount of time needed to allow the Arduino to complete a reset cycle. Make sure that this value is set to a value that matches the reset needs of your Arduino board type.
+
+Here are some typical reset wait times by board type:
+
+| Board Type    | Seconds       |
+|:-------------:|--------------:|
+| Uno           | 2 (default)   |
+| Leonardo      | 0             |
+| Teensy        | 5             |
+
+For other board types, you may need to experiment with this value.
+
 **When using the pymata3 API and wish to include a sleep in your application, use the pymata3 sleep method instead of time.sleep(). So if your pymata3 instance is called 'board', and you want to sleep for 1 second, you would call board.sleep(1)**
 
 If your code calls a blocking method or function, you may need to convert that code to an asyncio future.
