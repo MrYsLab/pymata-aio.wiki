@@ -28,7 +28,7 @@ The format for these messages is:
 | get_pin_state             | [PIN] | [PIN_NUMBER, PIN_MODE, PIN_STATE] |
 | get_protocol_version      | ["null"] | [PROTOCOL_VERSION] |
 | get_pymata_version        | ["null"] | [PYMATA_VERSION] |
-| i2c_config                | [I2C_ADDRESS ] | i2c_data |
+| i2c_config                | [I2C_ADDRESS ] | [i2c_data] |
 | i2c_read_data             | [I2C_ADDRESS, I2C_REGISTER, NUMBER_OF_BYTES, I2C_READ_TYPE ] | [DATA] |
 | i2c_read_request          | [I2C_ADDRESS, I2C_REGISTER, NUMBER_OF_BYTES, I2C_READ_TYPE ] | [DATA] |
 | i2c_write_request         | [I2C_DEVICE_ADDRESS, [DATA_TO_WRITE]] | No Return Message |
@@ -44,7 +44,8 @@ The format for these messages is:
 | stepper_step              | [SPEED, NUMBER_OF_STEPS] | No Return Message |
        
        
-Unsolicited Messages to Client
+**Unsolicited Messages to Client**
+
 | Method                    |  JSON  Paramaters To Remote Application|                           
 | ------------------------- |:-------------------|
 | analog_message_reply | [PIN, DATA_VALUE] |
