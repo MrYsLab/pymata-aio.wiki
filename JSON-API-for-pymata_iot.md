@@ -1,3 +1,12 @@
+When using pymata_iot, the message API is a set of JSON messages.
+The format for these messages is:
+
+`{"method": "METHOD NAME LISTED IN TABLE", "params": PARAMETERS IN TABLE}`
+
+[Click here](https://gist.github.com/MrYsLab/fc6d9def21832f4b743b) to see a sample HTML client.
+
+
+
 
 | Method                    | JSON Parameters From Remote Application | JSON  Paramaters To Remote Application|                           
 | ------------------------- |:-------------------  | ------------------------------- |
@@ -36,7 +45,6 @@
        
        
 Unsolicited Messages to Client
-
 | Method                    |  JSON  Paramaters To Remote Application|                           
 | ------------------------- |:-------------------|
 | analog_message_reply | [PIN, DATA_VALUE] |
