@@ -1,4 +1,5 @@
-| Method                    | JSON Parameters to pymata_iot | JSON Return Paramaters |                           
+
+| Method                    | JSON Parameters From Remote Application | JSON  Paramaters To Remote Application|                           
 | ------------------------- |:-------------------  | ------------------------------- |
 | analog_read               | [ANALOG_PIN]         |  [PIN, ANALOG_DATA_VALUE] |                                 
 | analog_write              | [PIN, WRITE_VALUE] | No Return Message |
@@ -20,15 +21,29 @@
 | get_pymata_version        | ["null"] | [PYMATA_VERSION] |
 | i2c_config                | [I2C_ADDRESS ] | i2c_data |
 | i2c_read_data             | [I2C_ADDRESS, I2C_REGISTER, NUMBER_OF_BYTES, I2C_READ_TYPE ] | [DATA] |
-| i2c_read_request          |
-| i2c_write_request         |
-| play_tone                 |
-| set_analog_latch          |
-| set_digital_latch         |
-| set_pin_mode              |
-| set_sampling_interval     |
-| sonar_config              |
-| sonar_read                |
-| servo_config              |
-| stepper_config            |
-| stepper_step              
+| i2c_read_request          | [I2C_ADDRESS, I2C_REGISTER, NUMBER_OF_BYTES, I2C_READ_TYPE ] | [DATA] |
+| i2c_write_request         | [I2C_DEVICE_ADDRESS, [DATA_TO_WRITE]] | No Return Message |
+| play_tone                 | [PIN, TONE_COMMAND, FREQUENCY(Hz), DURATION(MS)] |  No Return Message | 
+| set_analog_latch          | [PIN, THRESHOLD_TYPE, THRESHOLD_VALUE] | [PIN, DATA_VALUE_LATCHED, TIMESTAMP_STRING] |
+| set_digital_latch         | [PIN, THRESHOLD (0 or 1)] | [PIN, DATA_VALUE_LATCHED, TIMESTAMP_STRING] |
+| set_pin_mode              | [PIN, MODE] | No Return Message |
+| set_sampling_interval     | [INTERVAL] |  No Return Message |
+| sonar_config              | [TRIGGER_PIN, ECHO_PIN, PING_INTERVAL(default=50), MAX_DISTANCE(default= 200 cm] | [DISTANCE_IN_CM] |
+| sonar_read                | [TRIGGER_PIN] | [TRIGGER_PIN, DATA_VALUE] |
+| servo_config              | [PIN, MINIMUM_PULSE(ms), MAXIMUM_PULSE(ms)] | No Return Message |
+| stepper_config            | [STEPS_PER_REVOLUTION, [PIN1, PIN2, PIN3, PIN4]] | No Return Message |
+| stepper_step              | [SPEED, NUMBER_OF_STEPS] | No Return Message |
+       
+       
+Unsolicited Messages to Client
+
+| Method                    |  JSON  Paramaters To Remote Application|                           
+| ------------------------- |:-------------------|
+| analog_message_reply | [PIN, DATA_VALUE] |
+| analog_latch_data_reply | [ANALOG_PIN, VALUE_AT_TRIGGER, TIME_STAMP_STRING] |
+| digital_message_reply | [PIN, DATA_VALUE] |
+| digital_latch_data_reply | [PIN, DATA_VALUE_AT_TRIGGER, TIME_STAMP_STRING] |
+| encoder_data_reply | [ENCODER VALUE] |
+| i2c_read_request_reply |  [DATA_VALUE] |
+| i2c_read_data_reply |  [DATA_VALUE] |
+| sonar_data_reply | [DATA_VALUE] |
