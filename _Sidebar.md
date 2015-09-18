@@ -11,7 +11,7 @@
 * API Usage Notes / Examples
      * [pymata3](https://github.com/MrYsLab/pymata-aio/wiki/Pymata3-Usage-Notes)
      * [pymata_core](https://github.com/MrYsLab/pymata-aio/wiki/PymataCore-Usage-Notes)
-     * [pymata_iot](https://github.com/MrYsLab/pymata-aio/wiki/PymataIOT-Usage-Notes)
+     * [pymata_iot](https://github.com/MrYsLab/pymata-aio/wiki/pymata_iot-Usage-Notes)
      * [SparkFun RedBot Experiments](https://github.com/MrYsLab/pymata-aio/tree/master/examples/sparkfun_redbot)
 * [How We Tested](https://github.com/MrYsLab/pymata-aio/wiki/How-We-Tested)
 * View the [Change Log](https://github.com/MrYsLab/pymata-aio/blob/master/documentation/changelog.md)
