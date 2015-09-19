@@ -1,5 +1,5 @@
 # Installing with _pip_
-The **_pip_** installation utility is included with Python 3.4.3. 
+The **_pip_** installation utility is included with Python 3.5. 
 
 To install:
 
@@ -14,7 +14,7 @@ or
 
 This will install the pymata_aio API files and their required external libraries.
 
-_Note, for Mac users, if you have multiple versions of python on your system (for example 2.7.5 and 3.4.3) you might try the command [sudo] pip3.4 install pymata-aio to make sure pymata-aio is installed for the correct Python version._
+_Note, for Mac users, if you have multiple versions of python on your system (for example 2.7.5 and 3.4.3) you might try the command [sudo] pip3.5 install pymata-aio to make sure pymata-aio is installed for the correct Python version._
 # Installing From A _Github Download_
 If you download the zip file using the _download zip_ button on https://github.com/MrYsLab/pymata-aio:
 
