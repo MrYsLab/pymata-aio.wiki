@@ -20,15 +20,20 @@ PymataIOT is invoked from a command line. Here is the usage information from the
 ```
 usage: pymata_iot.py [-h] [-host HOSTNAME] [-port PORT] [-wait WAIT]
                      [-comport COM] [-sleep SLEEP] [-log LOG]
+                     [-ardIPAddr AIPADDR] [-ardPort AIPPORT]
+                     [-handshake HANDSHAKE]
 
 optional arguments:
-  -h, --help      show this help message and exit
-  -host HOSTNAME  Server name or IP address
-  -port PORT      Server port number
-  -wait WAIT      Arduino wait time
-  -comport COM    Arduino COM port
-  -sleep SLEEP    sleep tune in ms.
-  -log LOG        redirect console output to log file
+  -h, --help            show this help message and exit
+  -host HOSTNAME        Server name or IP address
+  -port PORT            Server port number
+  -wait WAIT            Arduino wait time
+  -comport COM          Arduino COM port
+  -sleep SLEEP          sleep tune in ms.
+  -log LOG              redirect console output to log file
+  -ardIPAddr AIPADDR    Arduino IP Address (WiFly
+  -ardPort AIPPORT      Arduino IP port (WiFly
+  -handshake HANDSHAKE  IP Device Handshake String
 ```
 
 The default host is "localhost"
