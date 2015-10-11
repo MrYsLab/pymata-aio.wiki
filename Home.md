@@ -1,6 +1,6 @@
 ![logo](https://raw.github.com/MrYsLab/pymata-aio/master/documentation/images/logo.png)
 
-# So, what Is _pymata_aio_?
+# So, what is _pymata_aio_?
 It's the _second generation_ of the **PyMata** _easy-to-use,_ application programming interface for [Arduino Firmata](https://github.com/firmata/arduino). It uses the [Python asyncio library](https://docs.python.org/3/library/asyncio.html) at its core, for maximum concurrency performance. 
 
 ## Three Independent APIs Are Included.
