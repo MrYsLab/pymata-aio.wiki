@@ -32,3 +32,11 @@ Examples:
     * [Wiring Diagram](https://github.com/MrYsLab/pymata-aio/blob/master/documentation/images/ping.png)
 
 * [Creating a tone with a Piezo device](https://github.com/MrYsLab/pymata-aio/blob/master/test/tone_test.py) Requires the use of FirmataPlus.
+
+###Connection Errors:
+
+If you are seeing this message:
+
+`Do you have Arduino connectivity and do you have a Firmata sketch uploaded to the board?`
+
+You may need to use the com_port parameter to explicitly state the com port in use.
