@@ -32,6 +32,7 @@ The format for these messages is:
 | i2c_read_data             | [I2C_ADDRESS, I2C_REGISTER, NUMBER_OF_BYTES, I2C_READ_TYPE ] | [DATA] |
 | i2c_read_request          | [I2C_ADDRESS, I2C_REGISTER, NUMBER_OF_BYTES, I2C_READ_TYPE ] | [DATA] |
 | i2c_write_request         | [I2C_DEVICE_ADDRESS, [DATA_TO_WRITE]] | No Return Message |
+| keep_alive                | [keep alive period in seconds] | No Return Message |
 | play_tone                 | [PIN, TONE_COMMAND, FREQUENCY(Hz), DURATION(MS)] |  No Return Message | 
 | set_analog_latch          | [PIN, THRESHOLD_TYPE, THRESHOLD_VALUE] | [PIN, DATA_VALUE_LATCHED, TIMESTAMP_STRING] |
 | set_digital_latch         | [PIN, THRESHOLD (0 or 1)] | [PIN, DATA_VALUE_LATCHED, TIMESTAMP_STRING] |
