@@ -13,7 +13,7 @@
      * [pymata_core](https://github.com/MrYsLab/pymata-aio/wiki/PymataCore-Usage-Notes)
      * [pymata_iot](https://github.com/MrYsLab/pymata-aio/wiki/pymata_iot-Usage-Notes)
      * [SparkFun RedBot Experiments](https://github.com/MrYsLab/pymata-aio/tree/master/examples/sparkfun_redbot)
-     * [Digital and Analog Reporting Callback Method Guidelines]
+     * [Digital and Analog Reporting Callback Method Guidelines](https://github.com/MrYsLab/pymata-aio/wiki/Digital-And-Analog-Data-Reporting-Callback--Usage-Guidelines)
      * [Control-C handler application code examples](https://github.com/MrYsLab/pymata-aio/tree/master/examples/control_C_handlers)
 * [How We Tested](https://github.com/MrYsLab/pymata-aio/wiki/How-We-Tested)
 * View the [Change Log](https://github.com/MrYsLab/pymata-aio/blob/master/documentation/changelog.md)
