@@ -10,6 +10,8 @@ Here are some typical reset wait times by board type:
 
 For other board types, you may need to experiment with this value.
 
+**When retrieving input data, it is preferrable to use a callback method instead of polling for the data value. An example can be found [here](https://gist.github.com/MrYsLab/0b9f125f04f171065af0).**
+
 **When using the pymata3 API and wish to include a sleep in your application, use the pymata3 sleep method instead of time.sleep(). So if your pymata3 instance is called 'board', and you want to sleep for 1 second, you would call board.sleep(1)**
 
 If your code calls a blocking method or function, you may need to convert that code to an asyncio future.
