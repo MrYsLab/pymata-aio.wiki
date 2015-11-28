@@ -1,5 +1,5 @@
-Python 3.5 asyncio for Windows exhibits strange behavior when combining a sleep timer, with printing analog input values. Both Linux, and Mac do not exhibit this behavior. The behavior manifests itself it by incorrectly reporting analog input values
+If you have enabled one or more analog inputs and the data reported seems to be lagging behind the actual data changes, you may need to change sampling interval of your Arduino.
 
-The "fix" is to start python with the -u option and adding the flush option to print statements.
+To do so, call the API method, set_sampling_interval after instantiating pymata3 or pymata_core.
 
-An example of the "fix"may be found [here](https://gist.github.com/MrYsLab/c3a69625cf844cbeb9e0)
+For 2 enabled analog pins, a sampling interval of 30 ms was appropriate in my tests. If 5 analog inputs are enabled, changing the sampling rate to 100 ms was the correct value. You may need to experiment with these values.
