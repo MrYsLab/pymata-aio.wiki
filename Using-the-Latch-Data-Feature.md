@@ -1,0 +1,1 @@
+The Latch Data feature is convenient way to monitor and receive notification of an input data event.
