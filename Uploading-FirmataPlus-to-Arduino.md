@@ -11,6 +11,8 @@ It is distributed as a zip file. If you downloaded the pyamta_aio distribution f
 
 Open the Arduino IDE and select File/Preferences to determine your _sketchbook_ location. 
 
+![](https://github.com/MrYsLab/pymata-aio/blob/master/documentation/images/arduinoSketchDir.png)
+
 Close the Arduino IDE and extract the libraries.zip file into the sketchbook location directory.
 
 Re-open the Arduino IDE, select File/Examples/FirmataPlus/FiramataPlus and upload to your Arduino.
