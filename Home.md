@@ -1,5 +1,11 @@
 ![logo](https://raw.github.com/MrYsLab/pymata-aio/master/documentation/images/logo.png)
 
+### SPECIAL NOTE: The pyserial API for version 3.0 was changed by it's author, that [causes an exception to be thrown](https://github.com/MrYsLab/pymata-aio/issues/34#issuecomment-168404752). Please make sure that you are using pyserial 2.7 until this issue is resolved. To download pyserial 2.7, use the following command:
+
+`
+pip install pyserial==2.7
+`
+
 # So, what is _pymata_aio_?
 It's the _second generation_ of the **PyMata** _easy-to-use,_ application programming interface for [Arduino Firmata](https://github.com/firmata/arduino). It uses the [Python asyncio library](https://docs.python.org/3/library/asyncio.html) at its core, for maximum concurrency performance. 
 
