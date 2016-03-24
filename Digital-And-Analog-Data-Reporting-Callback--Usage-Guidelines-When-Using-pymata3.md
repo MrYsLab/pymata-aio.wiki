@@ -9,7 +9,7 @@ CB_TYPE_DIRECT states that your callback function is a non-asyncio coroutine, an
 If you are using pymata3, and are specifying CB_TYPE_DIRECT, and wish to call a pymata3 API method in the callback function, you will need to wrap the function call in an "ensure_future". You will also need to add "import asyncio" to your project. For example, if you wish to call digital_write within the call back, the call would look like this:
 
 ```
-asyncio.ensure_future(self.board.core.write(13, 0))
+asyncio.ensure_future(self.board.core.digital_write(13, 0))
 ```
 
 This "casts" the method call as an asyncio call and calls the pymata_core function directly.
