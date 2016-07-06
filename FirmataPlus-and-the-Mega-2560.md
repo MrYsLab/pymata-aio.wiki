@@ -1,0 +1,1 @@
+The Mega 2560 has a bug in its boot loader when using the AVR watchdog timer. If you are using the Mega 2560, please use [this version](https://github.com/MrYsLab/PyMata/blob/master/ArduinoSketch/libraries.zip) of FirmataPlus to avoid the bug. Please note that this version does not support the keepalive feature.
