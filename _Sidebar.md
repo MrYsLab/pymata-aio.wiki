@@ -4,7 +4,7 @@
 * [Installation](https://github.com/MrYsLab/pymata-aio/wiki/Installation)
 * [Uploading StandardFirmata](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-StandardFirmata-To-Arduino)
 * [Uploading FirmataPlus](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
-  * [Usage Note For The Mega 2560]()
+  * [Usage Note For The Mega 2560](https://github.com/MrYsLab/pymata-aio/wiki/FirmataPlus-and-the-Mega-2560)
 * API Documentation
      * [pymata_3](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_aio.html#module-pymata_aio.pymata3)
      * [pymata_core](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_aio.html#module-pymata_aio.pymata_core)
