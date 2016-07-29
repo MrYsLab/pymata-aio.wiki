@@ -1,4 +1,4 @@
-Mega 2560 users, please [see this page](https://github.com/MrYsLab/pymata-aio/wiki/FirmataPlus-and-the-Mega-2560) before installing FirmataPlus.
+Leonardo and Mega 2560 users, please upload FirmataPlus32u4 instead of FirmataPlus
 
 **_FirmataPlus_** is a custom enhanced version of StandardFirmata that is included with this distribution.
 It provides support for:
