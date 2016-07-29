@@ -1,13 +1,13 @@
-Leonardo and Mega 2560 users, please upload FirmataPlus32u4 instead of FirmataPlus
 
 **_FirmataPlus_** is a custom enhanced version of StandardFirmata that is included with this distribution.
 It provides support for:
 
 1. HC-SR04 Sonar distance devices
-1. Rotary Encoder
+1. Rotary Encoder (not supported for FirmataPlus32u4)
 1. Stepper Motor Support
 1. Piezo tone generation.
 
+Leonardo and Mega 2560 users, please upload **_FirmataPlus32u4_** instead of FirmataPlus
 
 It is distributed as a zip file. If you downloaded the pyamta_aio distribution from Github and extracted the files, you will find a libraries.zip file in the FirmataPlus directory. You can also directly download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
 
