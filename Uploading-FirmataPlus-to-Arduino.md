@@ -19,4 +19,4 @@ Close the Arduino IDE and extract the libraries.zip file into the sketchbook loc
 
 Re-open the Arduino IDE, select File/Examples/FirmataPlus/FiramataPlus and upload to your Arduino.
 
-![standardfirmata](https://mryslab.github.io/pymata-aio/documentation/images/firmataplus.png)
+![standardfirmata](https://github.com/MrYsLab/pymata-aio/blob/master/documentation/images/firmataplus.png)
