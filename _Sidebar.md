@@ -6,7 +6,7 @@
 * [Uploading FirmataPlus](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
 * API Documentation
      * [pymata_3](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata3.html)
-     * [pymata_core](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_aio.html#module-pymata_aio.pymata_core)
+     * [pymata_core](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_core.html)
      * [pymata_iot](https://github.com/MrYsLab/pymata-aio/wiki/JSON-API-for-pymata_iot)
 * API Usage Notes / Examples
      * [pymata3](https://github.com/MrYsLab/pymata-aio/wiki/Pymata3-Usage-Notes)
