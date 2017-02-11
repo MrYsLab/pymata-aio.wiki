@@ -1,4 +1,6 @@
 Some Examples:
+Make sure you have pymata_iot running before running the examples.
+
 * [A Simple HTML Example](https://gist.github.com/MrYsLab/fc6d9def21832f4b743b) (source code).
 * [A Full Uno Web Controller](http://mryslab.github.io/pymata-aio/examples/uno_iot_tester.html) (this will bring up a web page). 
 Connect your UNO to your computer, start up pymata_iot as described below, click on the link and you will be controlling your UNO from the browser!
