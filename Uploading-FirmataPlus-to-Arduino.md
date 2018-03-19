@@ -9,7 +9,9 @@ It provides support for:
 
 Leonardo and Mega 2560 users, please upload **_FirmataPlus32u4_** instead of FirmataPlus
 
-It is distributed as a zip file. If you downloaded the pyamta_aio distribution from Github and extracted the files, you will find a libraries.zip file in the FirmataPlus directory. You can also directly download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
+PLEASE NOTE: **FirmataPlus** is different than StandardFirmataPlus. StandardFirmataPlus **WILL NOT WORK CORRECTLY**.
+
+**FirmataPlus** is distributed as a zip file. If you downloaded the pyamta_aio distribution from Github and extracted the files, you will find a libraries.zip file in the FirmataPlus directory. You can also directly download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
 
 Open the Arduino IDE and select File/Preferences to determine your _sketchbook_ location. 
 
