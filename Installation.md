@@ -18,7 +18,7 @@ _Note, for Mac users, if you have multiple versions of python on your system (fo
 # Installing From A _Github Download_
 If you download the zip file using the _download zip_ button on https://github.com/MrYsLab/pymata-aio:
 
-1. Install both the [pySerial](http://pyserial.sourceforge.net/) library and [Autobahn with asyncio option](http://autobahn.ws/python/installation.html) library.
+1. Install both the [pySerial](https://github.com/pyserial/pyserial) library and [websockets](https://github.com/aaugustin/websockets) library.
 1. Using your favorite extraction tool, extract the pymata_aio files from the downloaded zip file to a convenient directory.
 1. Open a command window and go to the directory and verify that the file _setup.py_ is present.Using Python3 type:
 
@@ -26,4 +26,4 @@ If you download the zip file using the _download zip_ button on https://github.c
 
 or
 
-`sudo python setup.py install`
+`sudo python3 setup.py install`
