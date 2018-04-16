@@ -35,7 +35,7 @@ Examples:
 
 * [Creating a tone with a Piezo device](https://github.com/MrYsLab/pymata-aio/blob/master/test/tone_test.py) Requires the use of FirmataPlus.
 
-###Connection Errors:
+### Connection Errors:
 
 If you are seeing this message:
 
