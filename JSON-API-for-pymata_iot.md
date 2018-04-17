@@ -3,7 +3,7 @@ The format for these messages is:
 
 `{"method": "METHOD NAME LISTED IN TABLE", "params": PARAMETERS IN TABLE}`
 
-[Click here](https://gist.github.com/MrYsLab/fc6d9def21832f4b743b) to see a sample HTML client.
+[Click here](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_core.m.html) to see a sample HTML client.
 
 
 
