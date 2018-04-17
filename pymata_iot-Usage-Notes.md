@@ -70,8 +70,6 @@ Using COM Port:/dev/ttyUSB0
 
 Initializing Arduino - Please wait... Auto-discovery complete. Found 20 Digital Pins and 6 Analog Pins
 
-
-Websocket server operating on: ws://localhost:9000
 ```
 
 
