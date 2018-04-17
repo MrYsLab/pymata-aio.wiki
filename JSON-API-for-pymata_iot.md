@@ -1,9 +1,9 @@
-When using pymata_iot, the message API is a set of JSON messages, that are proxies for pymata_core methods. To view the pymata_core API [click here.]()
+When using pymata_iot, the message API is a set of JSON messages, that are proxies for pymata_core methods. To view the pymata_core API [click here.](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_core.m.html)
 The format for these messages is:
 
 `{"method": "METHOD NAME LISTED IN TABLE", "params": PARAMETERS IN TABLE}`
 
-[Click here](http://htmlpreview.github.io/?https://github.com/MrYsLab/pymata-aio/blob/master/documentation/html/pymata_core.m.html) to see a sample HTML client.
+[Click here](https://github.com/MrYsLab/pymata-aio/blob/master/examples/pwm_pin_example.html) to see a sample HTML client.
 
 
 
