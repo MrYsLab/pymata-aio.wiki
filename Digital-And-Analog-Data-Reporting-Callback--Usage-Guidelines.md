@@ -24,3 +24,22 @@ If you don't need to call a pymata-aio method in the callback, for example, upda
 Data is returned to the callback method in the form an of a 3 element list. The first element is the pin number, the second is data value, and the third is the pin type.
 
 For example, a return value of [2, 1023, 2] indicates that pin 2 returns a value of 1023 and the pin type is analog. The pin type may be found in [constants.py](https://github.com/MrYsLab/pymata-aio/blob/master/pymata_aio/constants.py) in the pin mode section.
+
+**Reenabling The Latch Within The Callback Routine**
+
+
+This is a sample callback function that performs a latch reenable.
+```
+def latch_callback(data):
+    print(str(data))
+    print(time.ctime(int(data[2])))
+
+    # reenable the latch within the callback routine
+    asyncio.ensure_future(board.core.board.set_analog_latch(2, Constants.LATCH_GT, 99, latch_callback))
+
+# initial latch enable outside of the callback
+board.set_analog_latch(2, Constants.LATCH_GT, 99, latch_callback)
+```
+
+Notice the difference in syntax when initially enabling the latch and when it is re-enabled within a callback function
+
