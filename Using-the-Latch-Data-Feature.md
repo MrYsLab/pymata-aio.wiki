@@ -1,6 +1,6 @@
-The Latch Data feature is convenient way to monitor and receive notification for an input data event. It allows you to select the threshold criteria (equal, less than, greater than, etc) for a specific threshold value and receive callback notification when the event occurs. In addition, a time stamp is provided for the time of the occurrence.
+The Latch Data feature is a convenient way to monitor and receive notification for an input data event. It allows you to select the threshold criteria (equal, less than, greater than, etc) for a specific threshold value and receive callback notification when the event occurs. In addition, a time stamp is provided for the time of the occurrence.
 
-For example, you would like to monitor a temperature sensor and would like to be notified when a temperature exceeds some threshold. At the same time you want to continuously print the current value of a potentiometer every 5 seconds. Here is a code example:
+For example, you would like to monitor a temperature sensor and would like to be notified when a temperature exceeds some threshold. At the same time, you want to continuously print the current value of a potentiometer every 5 seconds. Here is a code example:
 
 ```
 from pymata_aio.pymata3 import PyMata3
@@ -22,6 +22,9 @@ def latch_callback(data):
     print(str(data))
     print(time.ctime(int(data[2])))
 
+    # reenable the latch within the callback routine
+    asyncio.ensure_future(board.core.board.set_analog_latch(2, Constants.LATCH_GT, 99, latch_callback))
+
 board = PyMata3()
 
 # enable A2 to monitor a potentiometer and process data changes in the callback
@@ -41,4 +44,7 @@ while True:
 
 Data latches are "one-shots". Once a latch executes, you will need to rearm the latch if you wish to be notified of the event again.
 
-NOTE: Latch Data is available for both analog and digital inputs.
+To reenable the latch within the callback, use the following construct:
+```
+asyncio.ensure_future(board.core.set_analog_latch
+```
