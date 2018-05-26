@@ -25,7 +25,7 @@ Data is returned to the callback method in the form an of a 3 element list. The 
 
 For example, a return value of [2, 1023, 2] indicates that pin 2 returns a value of 1023 and the pin type is analog. The pin type may be found in [constants.py](https://github.com/MrYsLab/pymata-aio/blob/master/pymata_aio/constants.py) in the pin mode section.
 
-**Reenabling The Latch Within The Callback Routine**
+**Reenabling The Latch Within The Callback Routine For PyMata3**
 
 
 This is a sample callback function that performs a latch reenable.
