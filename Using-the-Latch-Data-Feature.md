@@ -44,7 +44,7 @@ while True:
 
 Data latches are "one-shots". Once a latch executes, you will need to rearm the latch if you wish to be notified of the event again.
 
-To reenable the latch within the callback, use the following construct:
+To reenable the latch within the callback when using PyMata3, use the following construct:
 ```
 asyncio.ensure_future(board.core.set_analog_latch
 ```
