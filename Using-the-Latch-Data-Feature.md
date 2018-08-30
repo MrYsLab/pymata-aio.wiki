@@ -46,5 +46,5 @@ Data latches are "one-shots". Once a latch executes, you will need to rearm the 
 
 To reenable the latch within the callback when using PyMata3, use the following construct:
 ```
-asyncio.ensure_future(board.core.set_analog_latch
+asyncio.ensure_future(board.core.set_analog_latch)
 ```
