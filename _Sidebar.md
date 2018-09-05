@@ -17,7 +17,7 @@
      * [Digital and Analog Reporting Callback Method Guidelines](https://github.com/MrYsLab/pymata-aio/wiki/Digital-And-Analog-Data-Reporting-Callback--Usage-Guidelines)
      * [Using The Latch Data Feature](https://github.com/MrYsLab/pymata-aio/wiki/Using-the-Latch-Data-Feature)
      * [Control-C handler application code examples](https://github.com/MrYsLab/pymata-aio/tree/master/examples/control_C_handlers)
-     *[Preferred Way To Control A Piezo Tone Device]() 
+     *[Preferred Way To Control A Piezo Tone Device](https://github.com/MrYsLab/pymata-aio/wiki/Preferred-Way-To-Control-A-Piezo-Tone-Device) 
 * [How We Tested](https://github.com/MrYsLab/pymata-aio/wiki/How-We-Tested)
 * View the [Change Log](https://github.com/MrYsLab/pymata-aio/blob/master/documentation/changelog.md)
 * [Reporting Bugs/Contact Info](https://github.com/MrYsLab/pymata-aio/wiki/Contacting-Us)
