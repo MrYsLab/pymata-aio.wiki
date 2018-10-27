@@ -42,7 +42,7 @@ For Linux and Mac users you may need to type:
 sudo pip3 install pyserial --upgrade
 ```
 
-The list_serial_ports utility will list all the serial ports and indicate the manufacture for any devices connected:
+The list_serial_ports utility will list all the serial ports and indicate the manufacturer for any devices connected:
 ```
 $ list_serial_ports
 /dev/ttyS0: No Manufacturer Listed
@@ -53,4 +53,10 @@ You can also use the list_serial_ports utility to test if your USB cable.
 
 ## Run Time Issues
 
-The most common run time issue is caused by improperly setting up callbacks for notification of signal changes on digital and analog input pins. This [page](https://github.com/MrYsLab/pymata-aio/wiki/Digital-And-Analog-Data-Reporting-Callback--Usage-Guidelines) describes using callbacks.
+The most common runtime issue is caused by improperly setting up callbacks for notification of signal changes on digital and analog input pins. This [page](https://github.com/MrYsLab/pymata-aio/wiki/Digital-And-Analog-Data-Reporting-Callback--Usage-Guidelines) describes using callbacks.
+
+You can perform a simple runtime test, by running the [blink script](https://github.com/MrYsLab/pymata-aio/blob/master/examples/blink.py). It will flash the LED that is connected to pin 13 of your Arduino. It will also print the changing states of that pin to the console.
+
+## Reporting An Issue
+
+If you have tried all of the above and are still having issues, please file a [new issue](https://github.com/MrYsLab/pymata-aio/issues). Include a copy of your Python script and a description of when the problem occurred.
