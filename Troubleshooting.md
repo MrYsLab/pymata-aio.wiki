@@ -59,4 +59,4 @@ You can perform a simple runtime test, by running the [blink script](https://git
 
 ## Reporting An Issue
 
-If you have tried all of the above and are still having issues, please file a [new issue](https://github.com/MrYsLab/pymata-aio/issues). Include a copy of your Python script and a description of when the problem occurred.
+If you have tried all of the above and are still having issues, please file a [new issue](https://github.com/MrYsLab/pymata-aio/issues). Include a copy of your Python script, console output,  and a description of the problem.
