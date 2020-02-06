@@ -41,7 +41,8 @@ For Linux, if you need to install Python 3, here are the build and installation 
 ### **After Installation Verify The Python Version**
 
 **Windows Users:**
-After installation, open a command window and type: **python -V**. You should see **Python 3.5.2** or something similar.
+You must have Python 3.7 or greater installed.
+After installation, open a command window and type: **python -V**. You should see **Python 3.8.2** or something similar.
 
 **Linux Users:**
 After installation, open a command window and type: **python3 -V**. You should see **Python 3.5.2** or something similar.
