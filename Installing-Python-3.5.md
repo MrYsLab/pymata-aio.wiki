@@ -1,9 +1,9 @@
-# You must use Python 3.5.X to run pymata_aio 
+# You must use Python 3.to run pymata_aio 
 
 
 ### **Windows and Mac Users**
 
-To install Python 3.5 or later, go to the [Python home page](https://www.python.org/), and download the latest version of Python 3 for your operating system.
+To install Python 3 go to the [Python home page](https://www.python.org/), and download the latest version of Python 3 for your operating system.
 
 If you have Python 2.7 installed, you do not need to remove it. 
 
