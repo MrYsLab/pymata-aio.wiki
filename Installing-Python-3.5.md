@@ -13,7 +13,7 @@ During the installation process, if there is a checkbox to add Python 3.X to you
 
 **Linux Users:**
 
-Verify to see if you currently have Python 3.5 or greater installed by opening a terminal window and typing:
+To verify that you currently have the correct version of Python 3 installed for your operating system, open a terminal window and type:
 ```
 python3 -V
 ```
